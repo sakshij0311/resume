@@ -102,7 +102,7 @@ class TestMatcherAndFilters(unittest.TestCase):
         enriched = score_and_enrich_job(devops_job, profile)
         self.assertGreaterEqual(enriched.match_score, 70)
         self.assertIn("AWS", enriched.matched_skills)
-        self.assertIn("4.5+", enriched.cover_letter_draft)
+        self.assertIn("updated resume attached", enriched.cover_letter_draft)
 
 
 class TestStateAndEmailer(unittest.TestCase):

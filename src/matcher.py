@@ -121,18 +121,9 @@ def score_and_enrich_job(job: JobListing, profile: CandidateProfile) -> JobListi
 
 
 def build_cover_letter(job: JobListing, profile: CandidateProfile) -> str:
-    """Create a concise, recruiter-ready application email/cover note."""
-    top_skills = ", ".join(job.matched_skills[:6]) if job.matched_skills else ", ".join(profile.skills[:6])
-    exp_str = f"{profile.experience_years:g}+"
-
+    """Create a concise, recruiter-ready application email note."""
+    role_title = job.title.strip() or "DevOps Engineer"
     return (
-        f"Hi Hiring Team,\n\n"
-        f"I am applying for the {job.title} position at {job.company}. "
-        f"I have {exp_str} years of experience as a {profile.current_role} with hands-on expertise in {top_skills}.\n\n"
-        f"Total Experience: {exp_str} Years | Current CTC: {profile.current_ctc} | Expected CTC: {profile.expected_ctc} | Notice Period: {profile.notice_period}\n"
-        f"LinkedIn: {profile.linkedin_url}\n\n"
-        f"Please find my resume attached for your review.\n\n"
-        f"Best regards,\n"
-        f"{profile.full_name}\n"
-        f"{profile.phone} | {profile.email}"
+        f"I am writing to apply for the {role_title} position. "
+        f"Please find my updated resume attached for your consideration."
     )

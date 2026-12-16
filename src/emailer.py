@@ -77,9 +77,7 @@ def send_recruiter_applications(
                 continue
 
             msg = EmailMessage()
-            msg["Subject"] = (
-                f"Application for {job.title} | {profile.experience_years:g}+ Yrs DevOps | {profile.full_name}"
-            )
+            msg["Subject"] = f"Application for {job.title} Position"
             msg["From"] = f"{profile.full_name} <{smtp_user}>"
             msg["To"] = recipient
             msg["Reply-To"] = profile.email or smtp_user
