@@ -75,6 +75,7 @@ class JobStateStore:
             "source": job.source,
             "title": job.title,
             "company": job.company,
+            "location": job.location,
             "apply_url": job.apply_url,
             "emailed_to": emailed_to or [],
             "processed_at": datetime.now(timezone.utc).isoformat(),

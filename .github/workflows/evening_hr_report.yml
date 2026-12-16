@@ -1,0 +1,42 @@
+name: Daily 6 PM IST HR Outreach List
+
+on:
+  schedule:
+    # 12:15 UTC = 05:45 PM IST daily (buffer ensures delivery by 06:00 PM IST)
+    - cron: "15 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  evening-hr-report:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Send 6 PM IST HR outreach list email
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          DIGEST_RECIPIENT_EMAIL: ${{ secrets.DIGEST_RECIPIENT_EMAIL }}
+        run: python -m src.hr_report
+
+      - name: Upload 6 PM HR list HTML preview
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evening-hr-list-preview
+          path: data/latest_hr_list_preview.html
+          if-no-files-found: ignore
+          retention-days: 7

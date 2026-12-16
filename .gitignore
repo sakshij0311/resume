@@ -5,3 +5,4 @@ __pycache__/
 venv/
 .env
 data/latest_digest_preview.html
+data/latest_hr_list_preview.html

@@ -5,9 +5,11 @@ from __future__ import annotations
 import json
 import tempfile
 import unittest
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from src.emailer import render_digest_html, send_recruiter_applications
+from src.hr_report import IST, collect_hr_records, render_hr_list_html, render_hr_list_plaintext
 from src.matcher import (
     filter_recruiter_emails,
     matches_experience_requirement,
@@ -153,6 +155,52 @@ class TestStateAndEmailer(unittest.TestCase):
         self.assertIn("Senior DevOps Engineer", html_out)
         self.assertIn("hiring@cloudscale.io", html_out)
         self.assertIn("Apply Now", html_out)
+
+
+class TestHRReport(unittest.TestCase):
+    def test_collect_and_render_evening_hr_list(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            state_path = Path(tmpdir) / "processed.json"
+            now_utc = datetime.now(timezone.utc)
+            yesterday_utc = now_utc - timedelta(days=2)
+            payload = {
+                "processed_jobs": {
+                    "k1": {
+                        "source": "Naukri",
+                        "title": "Azure DevOps Engineer",
+                        "company": "CloudNine",
+                        "location": "Pune",
+                        "apply_url": "https://www.naukri.com/job-1",
+                        "emailed_to": ["hr@cloudnine.io"],
+                        "processed_at": now_utc.isoformat(),
+                    },
+                    "k2": {
+                        "source": "LinkedIn",
+                        "title": "SRE",
+                        "company": "OldTech",
+                        "location": "Remote",
+                        "apply_url": "https://www.linkedin.com/jobs/view/2",
+                        "emailed_to": ["talent@oldtech.io"],
+                        "processed_at": yesterday_utc.isoformat(),
+                    },
+                }
+            }
+            state_path.write_text(json.dumps(payload), encoding="utf-8")
+            store = JobStateStore(state_path)
+            today_rows, all_rows, total_today = collect_hr_records(store, target_date_ist=now_utc.astimezone(IST))
+
+            self.assertEqual(len(today_rows), 1)
+            self.assertEqual(today_rows[0].hr_email, "hr@cloudnine.io")
+            self.assertEqual(len(all_rows), 2)
+            self.assertEqual(total_today, 1)
+
+            html_body = render_hr_list_html("16 Dec 2026, 05:45 PM IST", today_rows, all_rows, total_today, "Sakshi Jamne")
+            self.assertIn("hr@cloudnine.io", html_body)
+            self.assertIn("CloudNine", html_body)
+            self.assertIn("talent@oldtech.io", html_body)
+
+            text_body = render_hr_list_plaintext("16 Dec 2026, 05:45 PM IST", today_rows, all_rows, total_today, "Sakshi Jamne")
+            self.assertIn("hr@cloudnine.io", text_body)
 
 
 if __name__ == "__main__":
