@@ -18,7 +18,7 @@
   },
   "recruiter_emailer": {
     "enabled": true,
-    "dry_run": true,
+    "dry_run": false,
     "max_emails_per_run": 10,
     "blocked_email_domains": [
       "linkedin.com",
