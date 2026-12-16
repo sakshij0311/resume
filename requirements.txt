@@ -1,0 +1,2 @@
+# Optional dependencies for local dev/testing (runtime uses Python 3.10+ standard library only)
+pytest>=8.0.0

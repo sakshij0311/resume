@@ -1,0 +1,57 @@
+{
+  "schedule_timezone": "Asia/Kolkata",
+  "imap": {
+    "enabled": true,
+    "host": "imap.gmail.com",
+    "port": 993,
+    "mailbox": "INBOX",
+    "lookback_hours": 30,
+    "allowed_sender_domains": [
+      "linkedin.com",
+      "naukri.com"
+    ]
+  },
+  "public_feeds": {
+    "remotive_enabled": true,
+    "arbeitnow_enabled": true,
+    "max_jobs_per_feed": 25
+  },
+  "recruiter_emailer": {
+    "enabled": true,
+    "dry_run": true,
+    "max_emails_per_run": 10,
+    "blocked_email_domains": [
+      "linkedin.com",
+      "naukri.com",
+      "infoedge.com",
+      "example.com"
+    ],
+    "blocked_email_prefixes": [
+      "noreply",
+      "no-reply",
+      "donotreply",
+      "do-not-reply",
+      "notification",
+      "notifications",
+      "alert",
+      "alerts",
+      "mailer",
+      "mailer-daemon",
+      "bounce",
+      "support",
+      "privacy",
+      "abuse"
+    ]
+  },
+  "digest_email": {
+    "enabled": true,
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": 465,
+    "recipient_email": "sakshijamne356@gmail.com",
+    "subject_prefix": "[Daily DevOps 4+ Yrs]"
+  },
+  "state": {
+    "file_path": "data/processed_jobs.json",
+    "retention_days": 60
+  }
+}
