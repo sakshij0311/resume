@@ -33,6 +33,7 @@ def run_pipeline(
     skip_imap: bool = False,
     skip_email_send: bool = False,
     preview_path: Path | None = None,
+    test_email: str = "",
 ) -> dict[str, int]:
     """Execute one full collection, matching, recruiter email, and digest run."""
     config = load_config(root_dir / "config.json")
@@ -45,10 +46,12 @@ def run_pipeline(
         retention_days=int(state_cfg.get("retention_days", 60)),
     )
 
+    test_recipient = test_email.strip()
     gmail_user = os.getenv("GMAIL_USER", "").strip() or profile.email
     gmail_app_password = os.getenv("GMAIL_APP_PASSWORD", "").strip()
     digest_recipient = (
-        os.getenv("DIGEST_RECIPIENT_EMAIL", "").strip()
+        test_recipient
+        or os.getenv("DIGEST_RECIPIENT_EMAIL", "").strip()
         or config.get("digest_email", {}).get("recipient_email", "").strip()
         or profile.email
         or gmail_user
@@ -120,7 +123,48 @@ def run_pipeline(
 
     recruiter_dry_run = force_dry_run or bool(recruiter_cfg.get("dry_run", True))
     outcomes = []
-    if recruiter_cfg.get("enabled", True):
+    if test_recipient:
+        sample_job = (
+            matched_jobs[0]
+            if matched_jobs
+            else score_and_enrich_job(
+                JobListing(
+                    source="TestPreview",
+                    title="Senior Azure DevOps Engineer (4+ Years)",
+                    company="Sample Tech Pvt. Ltd.",
+                    location="India / Remote",
+                    apply_url="https://www.linkedin.com/jobs/",
+                    description="Azure DevOps Terraform Kubernetes Docker GitLab CI/CD 4-7 years",
+                    experience_text="4-7 Yrs",
+                ),
+                profile,
+            )
+        )
+        test_job = JobListing(
+            source=sample_job.source,
+            title=sample_job.title,
+            company=sample_job.company,
+            location=sample_job.location,
+            apply_url=sample_job.apply_url,
+            description=sample_job.description,
+            experience_text=sample_job.experience_text,
+            recruiter_emails=[test_recipient],
+            matched_skills=sample_job.matched_skills,
+            match_score=sample_job.match_score,
+            cover_letter_draft=sample_job.cover_letter_draft,
+        )
+        outcomes = send_recruiter_applications(
+            jobs=[test_job],
+            profile=profile,
+            resume_path=resume_path,
+            smtp_user=gmail_user,
+            smtp_password=gmail_app_password,
+            smtp_host=config.get("digest_email", {}).get("smtp_host", "smtp.gmail.com"),
+            smtp_port=int(config.get("digest_email", {}).get("smtp_port", 465)),
+            max_emails=1,
+            dry_run=False,
+        )
+    elif recruiter_cfg.get("enabled", True):
         outcomes = send_recruiter_applications(
             jobs=matched_jobs,
             profile=profile,
@@ -162,7 +206,7 @@ def run_pipeline(
         if not ok:
             print("Digest skipped; check secrets/configuration.")
 
-    if not force_dry_run and not skip_email_send:
+    if not force_dry_run and not skip_email_send and not test_recipient:
         emailed_map: dict[str, list[str]] = {}
         for out in outcomes:
             if out.status == "sent":
@@ -184,6 +228,7 @@ def main() -> None:
     parser.add_argument("--skip-imap", action="store_true", help="Skip Gmail IMAP fetch (useful for local smoke testing)")
     parser.add_argument("--skip-email-send", action="store_true", help="Skip sending the digest email via SMTP")
     parser.add_argument("--output-preview", default="data/latest_digest_preview.html", help="Path to write HTML digest preview")
+    parser.add_argument("--test-email", default="", help="Send one sample application + digest email to this test address only")
     args = parser.parse_args()
 
     root_dir = Path(__file__).resolve().parent.parent
@@ -195,6 +240,7 @@ def main() -> None:
         skip_imap=args.skip_imap,
         skip_email_send=args.skip_email_send,
         preview_path=preview_path,
+        test_email=args.test_email,
     )
     print(f"Run complete: {stats}")
 
