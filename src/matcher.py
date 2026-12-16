@@ -123,21 +123,15 @@ def score_and_enrich_job(job: JobListing, profile: CandidateProfile) -> JobListi
 def build_cover_letter(job: JobListing, profile: CandidateProfile) -> str:
     """Create a concise, recruiter-ready application email/cover note."""
     top_skills = ", ".join(job.matched_skills[:6]) if job.matched_skills else ", ".join(profile.skills[:6])
-    highlights_block = "\n".join(f"- {item}" for item in profile.resume_highlights)
     exp_str = f"{profile.experience_years:g}+"
 
     return (
         f"Hi Hiring Team,\n\n"
-        f"I am writing to express my interest in the {job.title} role at {job.company}. "
-        f"I bring {exp_str} years of hands-on experience as a {profile.current_role}, with strong expertise in {top_skills}.\n\n"
-        f"Key Highlights:\n{highlights_block}\n\n"
-        f"Quick Details:\n"
-        f"- Total Experience: {exp_str} Years\n"
-        f"- Current / Expected CTC: {profile.current_ctc} / {profile.expected_ctc}\n"
-        f"- Notice Period: {profile.notice_period}\n"
-        f"- Preferred Locations: {', '.join(profile.preferred_locations[:5])}\n"
-        f"- LinkedIn: {profile.linkedin_url}\n\n"
-        f"Please find my resume attached for your review. I would welcome the opportunity to discuss how I can contribute to {job.company}.\n\n"
+        f"I am applying for the {job.title} position at {job.company}. "
+        f"I have {exp_str} years of experience as a {profile.current_role} with hands-on expertise in {top_skills}.\n\n"
+        f"Total Experience: {exp_str} Years | Current CTC: {profile.current_ctc} | Expected CTC: {profile.expected_ctc} | Notice Period: {profile.notice_period}\n"
+        f"LinkedIn: {profile.linkedin_url}\n\n"
+        f"Please find my resume attached for your review.\n\n"
         f"Best regards,\n"
         f"{profile.full_name}\n"
         f"{profile.phone} | {profile.email}"
