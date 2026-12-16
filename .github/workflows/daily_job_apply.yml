@@ -46,6 +46,15 @@ jobs:
             python -m src.main
           fi
 
+      - name: Upload digest HTML preview
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-digest-preview
+          path: data/latest_digest_preview.html
+          if-no-files-found: ignore
+          retention-days: 7
+
       - name: Persist deduplication state
         if: github.event.inputs.dry_run != 'true'
         run: |
