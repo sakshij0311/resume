@@ -1,3 +1,85 @@
 {
-  "processed_jobs": {}
+  "processed_jobs": {
+    "0b5a08823ab21d547d97": {
+      "apply_url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-software-architekt-java-cloud-native-microservices-bern-341058",
+      "company": "PROSTAFF Schweiz GmbH",
+      "emailed_to": [],
+      "location": "Bern",
+      "processed_at": "2026-12-17T09:42:55.114929+00:00",
+      "source": "Arbeitnow",
+      "title": "Senior Software Architekt \u2013 Java / Cloud Native / Microservices"
+    },
+    "14e4032c62e6c550d722": {
+      "apply_url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-sap-btp-entwickler-devops-engineer-80-refnr-48595-zurich-52628",
+      "company": "Wavestone Germany AG",
+      "emailed_to": [],
+      "location": "Z\u00fcrich",
+      "processed_at": "2026-12-17T09:42:55.114931+00:00",
+      "source": "Arbeitnow",
+      "title": "Senior SAP BTP Entwickler / DevOps Engineer (m/w/d) 80% (Ref.Nr.: 48595)"
+    },
+    "314d23850431bc2c1bde": {
+      "apply_url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/azure-cloud-architect-amersfoort-368632",
+      "company": "Friday Recruitment",
+      "emailed_to": [],
+      "location": "Amersfoort, Utrecht, Nederland",
+      "processed_at": "2026-12-17T09:42:55.114917+00:00",
+      "source": "Arbeitnow",
+      "title": "Azure Cloud Architect"
+    },
+    "39a15b299d39fa3ed188": {
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/cloud-infrastructure-engineer-toulouse-occitanie-364708",
+      "company": "Loftorbital",
+      "emailed_to": [],
+      "location": "Toulouse, Occitanie",
+      "processed_at": "2026-12-17T09:42:55.114923+00:00",
+      "source": "Arbeitnow",
+      "title": "Cloud Infrastructure Engineer"
+    },
+    "562344cb2c07e1328776": {
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/site-reliability-engineer-network-toulouse-occitanie-437235",
+      "company": "Loftorbital",
+      "emailed_to": [],
+      "location": "Toulouse, Occitanie",
+      "processed_at": "2026-12-17T09:42:55.114926+00:00",
+      "source": "Arbeitnow",
+      "title": "Site Reliability Engineer (Network)"
+    },
+    "636d5a185fd0ae3fd0dc": {
+      "apply_url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/aws-azure-cloud-engineer-amersfoort-347605",
+      "company": "Friday Recruitment",
+      "emailed_to": [],
+      "location": "Amersfoort, Utrecht, Nederland",
+      "processed_at": "2026-12-17T09:42:55.114907+00:00",
+      "source": "Arbeitnow",
+      "title": "AWS/Azure Cloud Engineer"
+    },
+    "9c31e9d9bd3c9e60da39": {
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/brevo/platform-engineer-orchestration-paris-france-426179",
+      "company": "Brevo",
+      "emailed_to": [],
+      "location": "Paris, France",
+      "processed_at": "2026-12-17T09:42:55.114922+00:00",
+      "source": "Arbeitnow",
+      "title": "Platform Engineer - Orchestration"
+    },
+    "9cd42fcc5b2198fda995": {
+      "apply_url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-platform-engineer-basel-39804",
+      "company": "SwissPeak Partners GmbH",
+      "emailed_to": [],
+      "location": "Basel, Basel-Stadt, Switzerland",
+      "processed_at": "2026-12-17T09:42:55.114920+00:00",
+      "source": "Arbeitnow",
+      "title": "Senior Platform Engineer"
+    },
+    "dcfcea740d05bb754f9c": {
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/catapult-sports/senior-devops-engineer-cologne-96509",
+      "company": "Catapult Sports",
+      "emailed_to": [],
+      "location": "Cologne, North Rhine-Westphalia, Germany",
+      "processed_at": "2026-12-17T09:42:55.114925+00:00",
+      "source": "Arbeitnow",
+      "title": "Senior DevOps Engineer"
+    }
+  }
 }
