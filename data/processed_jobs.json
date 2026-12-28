@@ -198,6 +198,15 @@
       "source": "Arbeitnow",
       "title": "Site Reliability Engineer, Infrastructure Platforms \u2014 UK (Intermediate to Staff)"
     },
+    "4ca4d7f3fcd1da3c7f38": {
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-site-reliability-engineer-token-factory-inference-platform-berlin-440731",
+      "company": "Nebius",
+      "emailed_to": [],
+      "location": "Berlin",
+      "processed_at": "2026-12-28T11:19:28.163559+00:00",
+      "source": "Arbeitnow",
+      "title": "Senior Site Reliability Engineer \u2014 Token Factory (Inference Platform)"
+    },
     "4dc55f5489ace6779c4a": {
       "apply_url": "https://www.arbeitnow.nl/jobs/companies/nebius/cloud-infrastructure-capacity-manager-agentic-search-amsterdam-306631",
       "company": "Nebius",
@@ -251,6 +260,15 @@
       "processed_at": "2026-12-20T09:16:50.194173+00:00",
       "source": "Arbeitnow",
       "title": "Data Platform Engineer"
+    },
+    "5d3e0437bfbafce2136d": {
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
+      "company": "virtual7 GmbH",
+      "emailed_to": [],
+      "location": "Remote",
+      "processed_at": "2026-12-28T11:19:28.163556+00:00",
+      "source": "Arbeitnow",
+      "title": "Cloud DevSecOps Engineer \u2013 Software Supply Chain Security (m/w/d)"
     },
     "5e18d701179d1db4addf": {
       "apply_url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-senior-staff-platform-engineer-450411",
@@ -387,6 +405,24 @@
       "source": "Arbeitnow",
       "title": "Interim - Azure Data Platform Engineer"
     },
+    "a65a5d0511083555d20c": {
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/neuphonic/infrastructure-platform-engineer-london-273458",
+      "company": "Neuphonic",
+      "emailed_to": [],
+      "location": "London",
+      "processed_at": "2026-12-28T11:19:28.163553+00:00",
+      "source": "Arbeitnow",
+      "title": "Infrastructure / Platform Engineer (London)"
+    },
+    "a83164ce165437931219": {
+      "apply_url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-202861",
+      "company": "SwissPeak Partners GmbH",
+      "emailed_to": [],
+      "location": "Bern, Berne, Switzerland",
+      "processed_at": "2026-12-28T11:19:28.163563+00:00",
+      "source": "Arbeitnow",
+      "title": "IoT Embedded Systems Engineer"
+    },
     "b605469ddbd4e8eec620": {
       "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/member-of-technical-staff-platform-london-139124",
       "company": "True Talent Solutions Partners",
@@ -449,6 +485,15 @@
       "processed_at": "2026-12-26T09:51:02.771116+00:00",
       "source": "Arbeitnow",
       "title": "Sr Data Platform Engineer"
+    },
+    "c655a49a04982f841e4c": {
+      "apply_url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-infrastructure-engineer-bern-25666",
+      "company": "SwissPeak Partners GmbH",
+      "emailed_to": [],
+      "location": "Bern, Berne, Switzerland",
+      "processed_at": "2026-12-28T11:19:28.163565+00:00",
+      "source": "Arbeitnow",
+      "title": "Senior Infrastructure Engineer"
     },
     "c7d69366079bae3420d1": {
       "apply_url": "https://www.arbeitnow.ch/jobs/companies/oepfelbaum-it-management-ag/senior-devops-engineer-zurich-22801",
@@ -576,6 +621,15 @@
       "source": "Arbeitnow",
       "title": "Test Automation Engineer with DevOps Skills (m/f/d)"
     },
+    "f0b03158221e5d204615": {
+      "apply_url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-409680",
+      "company": "SwissPeak Partners GmbH",
+      "emailed_to": [],
+      "location": "Zurich, Z\u00fcrich, Switzerland",
+      "processed_at": "2026-12-28T11:19:28.163542+00:00",
+      "source": "Arbeitnow",
+      "title": "Cloud and Platform Engineer"
+    },
     "f151e91ab7bbeb79468e": {
       "apply_url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-devops-engineer-parsdorf-bavaria-184110",
       "company": "isaraerospace",
@@ -611,6 +665,15 @@
       "processed_at": "2026-12-22T10:06:29.632902+00:00",
       "source": "Arbeitnow",
       "title": "Senior Scrum Master \u2013 IAM / BizDevOps (22193 / 60%)"
+    },
+    "f8e1b65648fed7eb3a6b": {
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/84674th44metrea9999/senior-devops-engineer-london-435191",
+      "company": "84674Th44Metrea9999",
+      "emailed_to": [],
+      "location": "London",
+      "processed_at": "2026-12-28T11:19:28.163561+00:00",
+      "source": "Arbeitnow",
+      "title": "Senior DevOps Engineer"
     }
   }
 }
