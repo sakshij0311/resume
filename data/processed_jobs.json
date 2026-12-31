@@ -1,5 +1,14 @@
 {
   "processed_jobs": {
+    "014591e724973c4d479e": {
+      "apply_url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-platform-engineer-den-haag-258689",
+      "company": "The Trainee Company",
+      "emailed_to": [],
+      "location": "Den Haag, Zuid-Holland, Nederland",
+      "processed_at": "2026-12-31T10:45:34.866630+00:00",
+      "source": "Arbeitnow",
+      "title": "Junior Platform Engineer"
+    },
     "0b5a08823ab21d547d97": {
       "apply_url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-software-architekt-java-cloud-native-microservices-bern-341058",
       "company": "PROSTAFF Schweiz GmbH",
@@ -8,6 +17,15 @@
       "processed_at": "2026-12-17T09:42:55.114929+00:00",
       "source": "Arbeitnow",
       "title": "Senior Software Architekt \u2013 Java / Cloud Native / Microservices"
+    },
+    "0ba2a1bdb4f39bc75988": {
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/jldigital-gmbh/it-consultant-cloud-ai-frankfurt-am-main-25891",
+      "company": "JL.Digital GmbH",
+      "emailed_to": [],
+      "location": "Frankfurt am Main",
+      "processed_at": "2026-12-31T10:45:34.866637+00:00",
+      "source": "Arbeitnow",
+      "title": "IT-Consultant Cloud & AI (m/w/d)"
     },
     "0c9fcff6ecba3c58de65": {
       "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/security-engineer-cloud-security-vulnerability-management-hq-berlin-bergmannstr-214bergmannstr-91581",
@@ -89,6 +107,24 @@
       "processed_at": "2026-12-18T09:29:45.858756+00:00",
       "source": "Arbeitnow",
       "title": "Backend Engineer, Source Code: Repository Services (Ruby)"
+    },
+    "252480e3ec1c0c7b856a": {
+      "apply_url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-platform-engineer-basel-281042",
+      "company": "SwissPeak Partners GmbH",
+      "emailed_to": [],
+      "location": "Basel, Basel-Stadt, Switzerland",
+      "processed_at": "2026-12-31T10:45:34.866646+00:00",
+      "source": "Arbeitnow",
+      "title": "Senior Platform Engineer"
+    },
+    "2641365fbfe3d6d8f62c": {
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/data-platform-engineer-cdi-bordeaux-452686",
+      "company": "mirakllabs",
+      "emailed_to": [],
+      "location": "Bordeaux",
+      "processed_at": "2026-12-31T10:45:34.866663+00:00",
+      "source": "Arbeitnow",
+      "title": "Data Platform Engineer (CDI)"
     },
     "2733a40175c65d20cdea": {
       "apply_url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/senior-cloud-engineer-azure-ratingen-60083",
@@ -198,6 +234,15 @@
       "source": "Arbeitnow",
       "title": "IoT Embedded Systems Engineer"
     },
+    "41059b79da932aa36b8b": {
+      "apply_url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-beheerder-devops-assen-311846",
+      "company": "The Trainee Company",
+      "emailed_to": [],
+      "location": "Assen, Drenthe, Nederland",
+      "processed_at": "2026-12-31T10:45:34.866650+00:00",
+      "source": "Arbeitnow",
+      "title": "Junior Beheerder DevOps"
+    },
     "440f7cc30ba843f6c9dc": {
       "apply_url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-ai-platform-engineering-86472",
       "company": "autoscout24",
@@ -288,6 +333,15 @@
       "source": "Arbeitnow",
       "title": "Senior Infrastructure Engineer"
     },
+    "5708ad1a4c91e9850438": {
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/datatonic/associate-engineer-ai-or-platform-london-429920",
+      "company": "Datatonic",
+      "emailed_to": [],
+      "location": "London",
+      "processed_at": "2026-12-31T10:45:34.866609+00:00",
+      "source": "Arbeitnow",
+      "title": "Associate Engineer (AI or Platform)"
+    },
     "5c1a94a18e9caca43cbb": {
       "apply_url": "https://www.arbeitnow.com/jobs/companies/orcristtechnologies/data-platform-engineer-210583",
       "company": "orcristtechnologies",
@@ -332,6 +386,15 @@
       "processed_at": "2026-12-17T09:42:55.114907+00:00",
       "source": "Arbeitnow",
       "title": "AWS/Azure Cloud Engineer"
+    },
+    "67370bbf9411ab55cb46": {
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/senior-data-platform-engineer-cdi-paris-403105",
+      "company": "mirakllabs",
+      "emailed_to": [],
+      "location": "Paris",
+      "processed_at": "2026-12-31T10:45:34.866659+00:00",
+      "source": "Arbeitnow",
+      "title": "Senior Data Platform Engineer (CDI)"
     },
     "6c075288a5c7fd9e925f": {
       "apply_url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-platform-engineer-basel-127216",
@@ -414,6 +477,15 @@
       "source": "Arbeitnow",
       "title": "DevOps | Practice Cloud Transformation"
     },
+    "8a42224f4148c6358ab7": {
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/data-platform-engineer-paris-289436",
+      "company": "mirakllabs",
+      "emailed_to": [],
+      "location": "Paris",
+      "processed_at": "2026-12-31T10:45:34.866667+00:00",
+      "source": "Arbeitnow",
+      "title": "Data Platform Engineer"
+    },
     "91d9164ef2c7ac95c22a": {
       "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/theodo/cloud-engineer-london-theodo-uk-137262",
       "company": "Theodo",
@@ -485,6 +557,24 @@
       "processed_at": "2026-12-29T10:52:15.907187+00:00",
       "source": "Arbeitnow",
       "title": "Cloud Engineer (m/w/d)"
+    },
+    "b4b5aa054f1029d3b4d6": {
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/yoummday/senior-cloud-security-engineer-azure-munich-44437",
+      "company": "Yoummday",
+      "emailed_to": [],
+      "location": "Munich",
+      "processed_at": "2026-12-31T10:45:34.866641+00:00",
+      "source": "Arbeitnow",
+      "title": "(Senior) Cloud Security Engineer \u2013 Azure (m/w/d)"
+    },
+    "b5aa308e68a77ce9023f": {
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/senior-data-platform-engineer-cdi-bordeaux-87498",
+      "company": "mirakllabs",
+      "emailed_to": [],
+      "location": "Bordeaux",
+      "processed_at": "2026-12-31T10:45:34.866654+00:00",
+      "source": "Arbeitnow",
+      "title": "Senior Data Platform Engineer (CDI)"
     },
     "b605469ddbd4e8eec620": {
       "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/member-of-technical-staff-platform-london-139124",
@@ -692,6 +782,15 @@
       "processed_at": "2026-12-24T10:14:43.679072+00:00",
       "source": "Arbeitnow",
       "title": "Test Automation Engineer with DevOps Skills (m/f/d)"
+    },
+    "ee08775ae16aa475d28b": {
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/veepee/site-reliability-engineer-data-platform-paris-380009",
+      "company": "Veepee",
+      "emailed_to": [],
+      "location": "Paris",
+      "processed_at": "2026-12-31T10:45:34.866624+00:00",
+      "source": "Arbeitnow",
+      "title": "Site Reliability Engineer- Data Platform  (W/M/X)"
     },
     "f0b03158221e5d204615": {
       "apply_url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-409680",
