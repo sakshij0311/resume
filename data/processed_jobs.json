@@ -135,6 +135,15 @@
       "source": "Arbeitnow",
       "title": "Senior Platform Engineer"
     },
+    "252b89b719fa4ce3a87d": {
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-technical-program-manager-gpu-cloud-capacity-planning-agentic-search-london-366214",
+      "company": "Nebius",
+      "emailed_to": [],
+      "location": "London",
+      "processed_at": "2027-01-02T10:16:03.228807+00:00",
+      "source": "Arbeitnow",
+      "title": "Senior Technical Program Manager \u2013 GPU & Cloud Capacity Planning (Agentic Search)"
+    },
     "2641365fbfe3d6d8f62c": {
       "apply_url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/data-platform-engineer-cdi-bordeaux-452686",
       "company": "mirakllabs",
@@ -269,6 +278,15 @@
       "processed_at": "2026-12-18T09:29:45.858741+00:00",
       "source": "Arbeitnow",
       "title": "Senior Software Engineer, AI Platform Engineering (m/f/d)"
+    },
+    "465d5905b770f742b3d2": {
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/mistralai/technical-program-manager-cloud-paris-139001",
+      "company": "Mistral.ai",
+      "emailed_to": [],
+      "location": "Paris",
+      "processed_at": "2027-01-02T10:16:03.228806+00:00",
+      "source": "Arbeitnow",
+      "title": "Technical Program Manager, Cloud"
     },
     "4c0beef463bfc100bba1": {
       "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-site-reliability-engineer-infrastructure-platforms-uk-intermediate-to-staff-226530",
@@ -431,6 +449,15 @@
       "processed_at": "2026-12-29T10:52:15.907194+00:00",
       "source": "Arbeitnow",
       "title": "Senior Hardware DevOps Engineer (Linux & Bare Metal)"
+    },
+    "73ef7d22e2e6d810fd8b": {
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/cloud-engineer-bordeaux-7385",
+      "company": "The Exploration Company",
+      "emailed_to": [],
+      "location": "Bordeaux",
+      "processed_at": "2027-01-02T10:16:03.228793+00:00",
+      "source": "Arbeitnow",
+      "title": "Cloud Engineer"
     },
     "7591bfeeebf01573bb60": {
       "apply_url": "https://www.arbeitnow.com/jobs/companies/skaylink/azure-cloud-architect-hamburg-48126",
@@ -738,6 +765,15 @@
       "source": "Arbeitnow",
       "title": "Sr Data Platform Engineer"
     },
+    "c997dcce5be749706cdf": {
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/fanduel/data-platform-engineer-edinburgh-284055",
+      "company": "Fanduel",
+      "emailed_to": [],
+      "location": "Edinburgh",
+      "processed_at": "2027-01-02T10:16:03.228811+00:00",
+      "source": "Arbeitnow",
+      "title": "Data Platform Engineer"
+    },
     "cb0cb3476f27ced062f5": {
       "apply_url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-281629",
       "company": "SwissPeak Partners GmbH",
@@ -810,6 +846,15 @@
       "source": "Arbeitnow",
       "title": "Senior DevOps Engineer"
     },
+    "de079f236b72d990b018": {
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/platform-engineer-c3-london-434324",
+      "company": "Kaluza",
+      "emailed_to": [],
+      "location": "London, UK",
+      "processed_at": "2027-01-02T10:16:03.228809+00:00",
+      "source": "Arbeitnow",
+      "title": "Platform Engineer (C3)"
+    },
     "e17450512331c89a4c4c": {
       "apply_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-395908",
       "company": "virtual7 GmbH",
@@ -854,6 +899,15 @@
       "processed_at": "2026-12-25T10:24:27.732170+00:00",
       "source": "Arbeitnow",
       "title": "Platform / DevOps / SRE Engineer"
+    },
+    "e970c8d3fad10a805620": {
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/checkoutcom/senior-cloud-engineer-i-london-336544",
+      "company": "Checkout.com",
+      "emailed_to": [],
+      "location": "London",
+      "processed_at": "2027-01-02T10:16:03.228804+00:00",
+      "source": "Arbeitnow",
+      "title": "Senior Cloud Engineer I"
     },
     "e9d3675b1d46add7acb3": {
       "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/prima/devops-engineer-london-464191",
@@ -944,6 +998,15 @@
       "processed_at": "2026-12-28T11:19:28.163561+00:00",
       "source": "Arbeitnow",
       "title": "Senior DevOps Engineer"
+    },
+    "fc48a1bfde586a26e432": {
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/devops-core-platform-paris-97035",
+      "company": "Signal Processing Engineer (RF Processing & Analytics)",
+      "emailed_to": [],
+      "location": "Paris",
+      "processed_at": "2027-01-02T10:16:03.228812+00:00",
+      "source": "Arbeitnow",
+      "title": "DevOps, Core Platform"
     }
   }
 }
